@@ -1,5 +1,5 @@
 # Welcome to the GenderMagRecordersAssistant wiki!
-The goal of this wiki is to provide contributors with a better understanding of GenderMag and how to contribute. If you have never heard of GenderMag before it might be worthwhile to check out [GenderMag.org](https://gendermag.org/). If you're new to OSS then we recommend checking out [try.github.io](https://try.github.io/). Then, if you want to get started contributing on this project check out our [Contributing Guide](https://github.com/GenderMagProject/GenderMagRecordersAssistant/blob/master/Contributing.MD).
+The goal of this wiki is to provide a better understanding of GenderMag and how to contribute to the GenderMagRecordersAssistant OSS project. If you have never heard of GenderMag before it might be worthwhile to check out [GenderMag.org](https://gendermag.org/). If you're new to OSS then we recommend checking out [try.github.io](https://try.github.io/). If you want to get started contributing to this project check out our [Contributing Guide](https://github.com/GenderMagProject/GenderMagRecordersAssistant/blob/master/Contributing.MD).
 
 ## GenderMag:
 * [The method](https://gendermag.org/gendermag.php)
